@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TJ Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <a href="#home" class="logo-link">
+                T<span>.O</span>
+         </a>
+        </div>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">
+        ☰
+    </div>
+</nav>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm <span class="wave">
+            <span>T</span><span>J</span>
+            </span></h1>
+            <img src="projects/replacement.jfif" alt="Profile Image" class="profile-image">
+            <p> I'm a social media manager helping businesses grow their online presence and focus on their another work.</p>
+            <a href="#projects" class="btn">View Projects</a>
+        </div>
+    </section>
+    <section id="services">
+    <div class="container">
+
+        <h2>My Services</h2>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <h3> <i class="fa-solid fa-calendar"></i> Content Scheduling</h3>
+                <p>
+                    Plan and schedule posts consistently to keep your social media active and organized.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3> <i class="fa-solid fa-comments"></i> Community Management</h3>
+                <p>
+                    Respond to comments and messages while maintaining a positive and engaging community.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3> <i class="fa-solid fa-chart-line"></i> Analytics & Reports</h3>
+                <p>
+                    Monitor page performance and provide reports to help improve your content strategy.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3> <i class="fa-solid fa-paint-brush"></i> Basic Graphic  Design</h3>
+                <p>
+                    Create clean and engaging graphics for social media posts and promotional content.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3> <i class="fa-solid fa-book"></i> Caption Writing</h3>
+                <p>
+                    Write captions that match your brand voice and encourage audience engagement.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3> <i class="fa-solid fa-film"></i> Basic Video Editing</h3>
+                <p>
+                    Edit short-form videos for Facebook, Instagram, TikTok, and YouTube Shorts.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+    <!-- Projects -->
+    <section id="projects">
+    <div class="container">
+        <h2>My Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="card">
+                <img src="projects/image1.jpeg" onclick="openImage(this.src)" alt="Youtube Short Video">
+                <h3>Youtube Short Video</h3>
+                <p>
+                    Utilized YouTube Analytics to monitor channel performance, 
+                    audience behavior, and content reach, 
+                    resulting in consistent growth in views and subscribers.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="projects/image2.jpeg" onclick="openImage(this.src)" alt="Live Streaming">
+                <h3>Gaming Live Stream</h3>
+                <p>
+                    Managed gaming live streams and maintained audience
+                    engagement during broadcasts.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="projects/image3.jpeg" onclick="openImage(this.src)" alt="Analytics">
+                <h3>Social Media Analytics</h3>
+                <p>
+                    Tracked audience insights, engagement rates, and
+                    follower growth using Facebook Professional Dashboard.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="projects/image4.jpeg" onclick="openImage(this.src)" alt="Monetization">
+                <h3>Monetization Progress</h3>
+                <p>
+                    Worked toward Facebook In-Stream Ads eligibility by
+                    increasing watch time and audience growth.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="projects/image5.jpeg" onclick="openImage(this.src)" alt="MTRDNK">
+                <h3>MTRDNK Community Page</h3>
+                <p>
+                    Built and managed the MTRDNK Facebook page with
+                    thousands of followers and active engagement.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+        
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+
+            <form id="contactForm">
+
+                <input type="text" name="name" placeholder="Your Name" required>
+
+                <input type="email" name="email" placeholder="Your Email" required>
+
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+
+                    <button type="submit">Send Message</button>
+                    <div class="hero-buttons">
+                        <a href="files/Olaguera.cv.pdf" class="btn btn-secondary" target="_blank">
+                            Download CV
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 TJ | All Rights Reserved</p>
+        <div class="social-icons">
+
+    <a href="https://github.com/https://github.com/chaeyoungie29" target="_blank">
+        <i class="fab fa-github"></i>
+    </a>
+
+    <a href="https://facebook.com/https://www.facebook.com/Metrodank" target="_blank">
+        <i class="fab fa-facebook"></i>
+    </a>
+
+    <a href="https://linkedin.com/in/https://www.linkedin.com/in/tj-olaguera-75944641b/" target="_blank">
+        <i class="fab fa-linkedin"></i>
+    </a>
+
+    <a href="mailto:tjolaguera000@gmail.com" target="_blank">
+        <i class="fas fa-envelope"></i>
+    </a>
+
+    <a href="https://instagram.com/https://www.instagram.com/tjolaguera/" target="_blank">
+        <i class="fab fa-instagram"></i>
+    </a>
+</div>
+    </footer>
+
+    <script>
+
+const hamburger = document.getElementById("hamburger");
+const navLinks = document.getElementById("navLinks");
+
+hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+
+function openImage(src){
+    window.open(src, "_blank");
+}
+
+// CONTACT FORM
+
+const scriptURL = "https://script.google.com/macros/s/AKfycbwDbMTpT7-IlGUNNoK8qz5O-CnzlITBmxa-jd-Efqy55yc23YcKHjNXxs9tLVt61YENDg/exec";
+
+const form = document.getElementById("contactForm");
+
+form.addEventListener("submit", async (e) => {
+
+    e.preventDefault();
+
+    const data = {
+        name: form.name.value,
+        email: form.email.value,
+        message: form.message.value
+    };
+
+    try{
+
+        const response = await fetch(scriptURL,{
+            method:"POST",
+            body:JSON.stringify(data)
+        });
+
+        alert("Message sent successfully!");
+
+        form.reset();
+
+    }catch(error){
+
+        alert("Something went wrong!");
+
+    }
+
+});
+
+</script>
+</body>
+</html>
