@@ -31,11 +31,11 @@
     <!-- Home -->
     <section id="home" class="hero">
         <div class="hero-content">
-            <h1>Hello, I'm <span class="wave">
-            <span>T</span><span>J</span>
-            </span></h1>
+            <h1>Welcome to my Portfolio, I'm <span class="name">Tj</span></h1>
             <img src="projects/replacement.jfif" alt="Profile Image" class="profile-image">
-            <p> I'm a social media manager helping businesses grow their online presence and focus on their another work.</p>
+            <p> 
+                <span id="typing"></span>
+            </p>
             <a href="#projects" class="btn">View Projects</a>
         </div>
     </section>
@@ -147,6 +147,56 @@
 
         </div>
     </div>
+
+    <!-- Tools -->
+     
+    <div class="tools">
+    <h3>Tools I Used</h3>
+
+    <div class="tools-icons">
+
+        <div class="tool">
+            <i class="fa-brands fa-facebook"></i>
+            <span>Meta Suite</span>
+        </div>
+
+        <div class="tool">
+            <i class="fa-brands fa-youtube"></i>
+            <span>YouTube Studio</span>
+        </div>
+
+        <div class="tool">
+            <i class="fa-solid fa-photo-film"></i>
+            <span>CapCut & Davinci Resolve</span>
+        </div>
+
+        <div class="tool">
+            <i class="fa-solid fa-palette"></i>
+            <span>Canva & Photoshop & Figma</span>
+        </div>
+
+        <div class="tool">
+            <i class="fa-solid fa-table"></i>
+            <span>Google Suites</span>
+        </div>
+
+        <div class="tool">
+            <i class="fa-solid fa-robot"></i>
+            <span>AI Tools</span>
+        </div>
+
+        <div class="tool">
+            <i class="fa-brands fa-discord"></i>
+            <span>Discord</span>
+        </div>
+
+        <div class="tool">
+            <i class="fa-solid fa-camera"></i>
+            <span>OBS Studio</span>
+        </div>
+
+    </div>
+</div>
 </section>
         
 
@@ -249,6 +299,43 @@ form.addEventListener("submit", async (e) => {
 
 });
 
+const words = [
+    "Social Media Manager",
+    "Aspiring Web Developer"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
+
+const typing = document.getElementById("typing");
+
+function type(){
+
+    const current = words[wordIndex];
+
+    if(!isDeleting){
+        typing.textContent = current.substring(0,charIndex++);
+    }else{
+        typing.textContent = current.substring(0,charIndex--);
+    }
+
+    let speed = 100;
+
+    if(!isDeleting && charIndex === current.length+1){
+        speed = 1500;
+        isDeleting = true;
+    }
+
+    if(isDeleting && charIndex === 0){
+        isDeleting = false;
+        wordIndex = (wordIndex+1)%words.length;
+    }
+
+    setTimeout(type,speed);
+}
+
+type();
 </script>
 </body>
 </html>
